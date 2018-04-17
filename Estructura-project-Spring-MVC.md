@@ -2,20 +2,20 @@
 Crear class Repositorio
 De el extenderán las demas clases del tipo repositorioClase:
 
-`public abstract class Repositorio {
+``public abstract class Repositorio {`
 
-	private EntityManagerFactory fabrica;
+	`private EntityManagerFactory fabrica;`
 
-	protected EntityManagerFactory obtenerFabrica() {
+	`protected EntityManagerFactory obtenerFabrica() {`
 
-		return fabrica;
-	}
+		`return fabrica;`
+	`}`
 	
-	@Inject
-	void setFabrica(EntityManagerFactory fabrica) {
+	`@Inject`
+	`void setFabrica(EntityManagerFactory fabrica) {`
 		
-		this.fabrica = fabrica;
-	}
-}`
+		`this.fabrica = fabrica;`
+	`}`
+`}``
 
 Cada clase que extienda de el, tendra la notación _@Service_
